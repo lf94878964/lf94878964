@@ -28,12 +28,12 @@ I'll keep adding more stuff in the future. If you're interested, feel free to in
 ### Live Stats
 
 <!-- BOT_STATS:START -->
-| Servers: 4.0k | Users: 394.6k | Commands: 4.47M |
+| Servers: 4.0k | Users: 394.7k | Commands: 4.48M |
 |:---:|:---:|:---:|
 | Version: 26.12.5 | Banned Users: 1117 | Banned Servers: 39 |
 
 
-<sub>Last updated: 2026-12-06 11:56:05 (UTC+8)</sub>
+<sub>Last updated: 2026-12-06 21:28:44 (UTC+8)</sub>
 <!-- BOT_STATS:END -->
 
 
